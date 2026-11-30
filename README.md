@@ -37,7 +37,7 @@ film-catalog-api/
 ## Быстрый старт
 
 ```bash
-git clone <ссылка-на-репозиторий>
+git clone https://github.com/Hikkeee/film-catalog-api.git
 cd film-catalog-api
 python -m venv .venv
 ```
